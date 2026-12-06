@@ -1,4 +1,4 @@
-# 郑惠英 · 游戏策划作品集
+# 郑惠英 · 作品集
 
 <img src="assets/portrait.jpg" alt="个人照片" width="155" align="right">
 
