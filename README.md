@@ -42,6 +42,10 @@
 
 [查看飞书策划案](https://my.feishu.cn/wiki/KKcOws6xRi7EKUkpdXicne4ln1e?create_from=create_doc_to_wiki)
 
+## AI 实践与数据分析
+
+从业务问题出发，连接数据、工具与分析结论。
+
 ### AI 驱动的游戏收入诊断与分析工作流
 
 **AI 工具应用 · 数据分析 · 商业化优化**
