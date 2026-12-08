@@ -9,6 +9,7 @@
 - **求职方向：** 游戏策划 · 商业化 / 活动
 - **教育背景：** 北京大学金融学硕士、清华大学会计学学士
 - **联系方式：** [ellen19981112@gmail.com](mailto:ellen19981112@gmail.com)
+- **在线主页：** [浏览作品集](https://hye0ch.github.io/hye0-game-portfolio/)
 - **完整履历：** [查看 PDF 简历](assets/resume.pdf)
 
 <br clear="all">
@@ -112,4 +113,4 @@
 
 ---
 
-仓库首页为作品集正文；[portfolio.html](portfolio.html)保留原网页排版，下载仓库后可用浏览器打开。
+[在线浏览作品集](https://hye0ch.github.io/hye0-game-portfolio/)；仓库首页保留文字版，网页入口为 [index.html](index.html)。
